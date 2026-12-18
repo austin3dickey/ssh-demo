@@ -41,7 +41,7 @@ by_decade = pd.read_sql(
         provoked_unprovoked,
         count(*) AS incidents
     FROM incidents
-    WHERE incident_year >= 1900
+    WHERE incident_year >= 1900 AND provoked_unprovoked IS NOT NULL
     GROUP BY 1, 2
     ORDER BY 1, 2
     """,

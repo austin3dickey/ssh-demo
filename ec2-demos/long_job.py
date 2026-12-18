@@ -1,5 +1,5 @@
 # Run this in the Console on the EC2 host, then disconnect (close the window or turn off wifi).
-# Reconnect a few minutes later: the job is still running and `estimates` has kept growing.
+# Reconnect a few minutes later: the job is still running and the batch count has kept climbing.
 
 import random
 import socket

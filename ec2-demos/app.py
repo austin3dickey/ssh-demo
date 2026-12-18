@@ -61,7 +61,7 @@ def server(input: Inputs, output: Outputs, session: Session):
         ax.plot(df["month"], df["encounters"])
         ax.set_ylabel("Encounters")
         ax.set_ylim(bottom=0)
-        locator = mdates.MonthLocator(bymonth=[1, 7])
+        locator = mdates.YearLocator()
         ax.xaxis.set_major_locator(locator)
         ax.xaxis.set_major_formatter(mdates.ConciseDateFormatter(locator))
         return fig

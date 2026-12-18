@@ -58,9 +58,8 @@ def server(input: Inputs, output: Outputs, session: Session):
     def decades():
         df = pd.read_sql(DECADE_QUERY, engine, params={"state": input.state()})
         fig, ax = plt.subplots()
-        ax.bar(df["decade"].astype(str), df["incidents"])
+        ax.bar(df["decade"], df["incidents"], width=8, align="edge")
         ax.set_ylabel("Incidents")
-        ax.tick_params(axis="x", labelrotation=90)
         return fig
 
     @render.data_frame

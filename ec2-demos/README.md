@@ -30,7 +30,7 @@ For the disconnect demo, set `"kernelSupervisor.shutdownTimeout": "4"` in your P
 
 **Web app.** Open `app.py` and press the Run Shiny App button. Positron forwards the port and the app shows up in the Viewer, even though it's querying a database the laptop can't reach.
 
-**Disconnect and reconnect.** Run `long_job.py` in the Console. It takes about 11 minutes and prints a timestamp per batch. Drop wifi, or close the window (needs the setting above), wait a minute or two, then reconnect and reopen the folder. The Console reattaches to the same session and the batch count has kept climbing. The Variables pane doesn't update while the job runs, so point at the timestamps instead.
+**Disconnect and reconnect.** Run `long_job.py` in the Console. It takes about 11 minutes and prints a timestamp per batch. Drop wifi, or close the window (needs the setting above), wait a minute or two, then reconnect and reopen the folder. The Console reattaches to the same session and the batch count has kept climbing. The Variables pane doesn't update while the job runs, so point at the timestamps instead. Closing the window stops anything running in a terminal, like the Shiny app, so do this demo after the web app.
 
 **Download speed.** Run `uv run python download_speed.py` in a terminal on the laptop, then in the remote window's terminal. It downloads one ~470 MB month of NYC taxi data from S3 via CloudFront and prints the throughput.
 
